@@ -49,6 +49,11 @@ PRODUCT_PACKAGES += \
     init.oem.fingerprint2.sh \
     init.vendor.st21nfc.rc
 
+# Moto Camera 4
+TARGET_MOTCAMERA4 := corfur
+
+$(call inherit-product, vendor/motorola/MotCamera4-sm6375/motcamera4.mk)
+
 # NFC
 PRODUCT_PACKAGES += \
     android.hardware.nfc-service.st \
