@@ -25,9 +25,9 @@ on boot
     chown root input /sys/class/sensors/Moto\ CapSense\ Ch4/enable
     chown root input /sys/class/sensors/Moto\ CapSense\ Ch4/poll_delay
 
-    # touch
-    chown system system /sys/class/touchscreen/primary/gesture
-    chmod 0660 /sys/class/touchscreen/primary/gesture
+    # Sensors
+    chown system system /sys/class/touchscreen/primary/double_tap_enabled
+    chown system system /sys/class/touchscreen/primary/double_tap_pressed
 
     write /proc/sys/vm/dirty_background_bytes 26214400
     write /proc/sys/vm/dirty_bytes 104857600
