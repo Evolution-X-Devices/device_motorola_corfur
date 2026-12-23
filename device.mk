@@ -49,10 +49,6 @@ PRODUCT_PACKAGES += \
     init.oem.fingerprint2.sh \
     init.vendor.st21nfc.rc
 
-# Lights
-PRODUCT_PACKAGES += \
-    android.hardware.light-service.lineage
-
 # NFC
 PRODUCT_PACKAGES += \
     android.hardware.nfc-service.st \
