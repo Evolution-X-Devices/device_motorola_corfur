@@ -50,10 +50,6 @@ PRODUCT_PACKAGES += \
     init.oem.fingerprint2.sh \
     init.vendor.st21nfc.rc
 
-# Lights
-PRODUCT_PACKAGES += \
-    android.hardware.light-service.lineage
-
 # Moto Camera 4
 TARGET_MOTCAMERA4 := corfur
 
